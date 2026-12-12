@@ -1,0 +1,1 @@
+{ "required": true, "package": "com.example.tinybackport.mixin", "compatibilityLevel": "JAVA_21", "mixins": ["AgeableMobMixin"], "injectors": { "defaultRequire": 1 } }

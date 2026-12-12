@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "tinybackport",
+  "version": "${version}", "license": "CC0-1.0",
+  "name": "Tiny Backport",
+  "description": "Brings features from 26.1 to Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": { "main": ["com.example.tinybackport.TinyBackport"], "client": ["com.example.tinybackport.TinyBackportClient"] },
+  "mixins": ["tinybackport.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
